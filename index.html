@@ -127,7 +127,7 @@
             <article class="team-member">
                 <img src="images/bob.jpg" alt="Bob portrait">
                 <h3>Bob Rite</h3>
-                <p class="job-title">CEO and Co-owner</p>
+                <p class="job-title">CFO and Co-owner</p>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi mollitia, qui doloremque odit non rerum aut natus saepe laboriosam, voluptates officiis dignissimos! Consequatur adipisci minus laboriosam dolores ducimus, voluptatum modi?</p>
             </article>
          </section>
@@ -138,11 +138,43 @@
             <h2>Contact Us</h2>
 
             <h3>Send us a message</h3>
+            <!-- email and message plus send button section-->
+            <!-- contact form all have a label that is linked its id witha class to style in css-->
             <form class="contact-form">
                 <label for="name">Full Name</label>
                 <input type="text" id="name" name="name">
+
+                 <label for="email">Email</label>
+                 <input type="email" id="email" name="email">
+
+                <label for="message">Message</label>
+                <input type="message" id="message" name="message" rows="6"></textarea> 
+                <!-- row is to set how tall the message box starts out-->
+                <button type="submit">Send</button>
             </form>
            </section>
+
+           <!-- hours of operation-->
+           <!-- ive tried using li and ul for this but ive quicly relised that the mockup shoes a table. I am using table for the grid, tr for rowws across, th for heading and td-->
+           <table class="hours-table">
+            <!-- days and hours-->
+            <tr>
+                <th>Days</th>
+                <th>Hours</th>
+            </tr>
+            <!-- week days-->
+              <tr>
+                <th>Monday - Friday</th>
+                <th>9 Am - 6 PM</th>
+            </tr>
+            <!-- weekends days-->
+             <tr>
+                <th>Saturday - Sunday</th>
+                <th>Closed</th>
+            </tr>
+           </table>
+
+
 
     </main>
 </body>
