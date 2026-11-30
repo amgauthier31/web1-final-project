@@ -39,6 +39,8 @@
      <main>
     <!-- Using welcome-banner to group the content of the welcome banner -->
     <section class="welcome-banner" id="home">
+             <!-- photo was missing here-->
+        <img src="images/main-banner.jpg" alt="office with sofas" class="banner-images">
         <h1>Welcome to Three Star Media</h1>
     <!-- Paragraph -->    
         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam sapiente mollitia laudantium! Fugit rerum, iste dolorum nesciunt similique facere suscipit velit illum quisquam ex. Neque, aspernatur. Maiores fugit reprehenderit voluptate?</p>
@@ -103,7 +105,9 @@
         </section>
          <!-- Our Vision section-->
          <!-- Using a group heading, with short paragraph and a link button all over the image-->
+
          <section class="vision">
+            <img src="images/vision.jpg" alt="paper boards" class="vison-images">
             <h2>Our Vision</h2>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, harum at? Quia voluptatum suscipit assumenda, expedita sapiente ab rem aperiam consequatur libero, blanditiis doloremque debitis molestiae, asperiores facere perspiciatis qui?</p>
             <a href="#" class="button-link">Learn More</a>
@@ -148,14 +152,17 @@
                  <input type="email" id="email" name="email">
 
                 <label for="message">Message</label>
-                <input type="message" id="message" name="message" rows="6"></textarea> 
+                <!-- messsage box not working-->
+                <!-- fix it with validator, i had a different opening and closing so i change it -->
+                <textarea id="message" name="message" rows="6"></textarea> 
                 <!-- row is to set how tall the message box starts out-->
                 <button type="submit">Send</button>
             </form>
-           </section>
 
            <!-- hours of operation-->
            <!-- ive tried using li and ul for this but ive quicly relised that the mockup shoes a table. I am using table for the grid, tr for rowws across, th for heading and td-->
+            <!-- added a missong h3 here-->
+            <h3>Hours of operation</h3> 
            <table class="hours-table">
             <!-- days and hours-->
             <tr>
@@ -164,18 +171,32 @@
             </tr>
             <!-- week days-->
               <tr>
-                <th>Monday - Friday</th>
-                <th>9 Am - 6 PM</th>
+                <td>Monday - Friday</td>
+                <!-- spelling correction Am to AM-->
+                <td>9 AM - 6 PM</td>
             </tr>
             <!-- weekends days-->
              <tr>
-                <th>Saturday - Sunday</th>
-                <th>Closed</th>
+                <td>Saturday - Sunday</td>
+                <td>Closed</td>
             </tr>
            </table>
 
-
+            <!-- map section-->
+            <!-- got the Alogonquin college map from google change my setting so its not on satelight and embed the code-->
+            <h3>Location</h3>
+            <iframe class="map" title="Algonquin College map" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2803.9689205868717!2d-75.76017372365881!3d45.3494396410885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAlgonquin%20College%2C%201385%20Woodroffe%20Ave!5e0!3m2!1sen!2sca!4v1796004203101!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
 
     </main>
+             <!-- Site footer-->
+         <!-- copyright and credits for images with link-->
+          <footer class="site-footer">
+            <p>&copy; Copyright Three Star Media, 2020</p>
+            <p>All images are taken from <a href="https://unsplash.com">Unsplash</a></p>
+          </footer>
 </body>
 </html>
+
+<!-- validator noticed warring for lorem language but its okay -->
+
