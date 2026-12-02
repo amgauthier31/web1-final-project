@@ -1,20 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+   <!--set up all file and folder with images-->
+   <!-- time to go black friday shooping-->
+    <!-- set character-->
     <meta charset="UTF-8">
+    <!-- initial scale at 1.0 so the page always open at 100%-->
+     <!-- viewport meta tag was in my notes from week 9-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Three Star Media</title> 
 </head>
+<!-- content inside body-->
 <body>
     <!-- Header set up-->
     <!-- Mobile layout with logo, nav links and search bar-->
     <!-- Desktop with logo, nav links and search bar-->
+     <!-- container for top of page with class-->
+      <!-- notes from week 12-->
      <header class="site-header">
         <!-- Logo-->
+         <!-- img, links, forms, table was in my notes from week 4-->
         <img src="images/logo.png" alt="Three Star Media Logo" class="logo">
 
         <!-- Main navigation list/menu-->
-        <!-- used ul for group links-->
+        <!-- used ul for group links and li for the content list -->
         <nav class="main-nav">
             <ul>
                 <li><a href="#home">Home</a></li>
@@ -26,10 +35,11 @@
         </nav>
 
     <!-- Search form using form instead of a div because a form can submit what the user types-->
+     <!-- this wraps the search control and div would not work for this-->
         <form class="search-form">
     <!-- label for names-->        
             <label for="search">Search</label>
-    <!-- input for search bar -->    
+    <!-- input for search bar with button to submit -->    
             <input type="search" id="search" name="search" placeholder="Search">
             <button type="submit">Search</button>
         </form>
@@ -38,8 +48,12 @@
     <!-- Main content with a h1-->
      <main>
     <!-- Using welcome-banner to group the content of the welcome banner -->
+     <!-- id is the Home link and class is only for styling-->
+      <!-- section was in my notes from week 3-->
+       <!-- class and id was in my notes from week 5-->
     <section class="welcome-banner" id="home">
              <!-- photo was missing here-->
+              <!-- all alt attached to images for images description-->
         <img src="images/main-banner.jpg" alt="office with sofas" class="banner-images">
         <h1>Welcome to Three Star Media</h1>
     <!-- Paragraph -->    
@@ -57,13 +71,16 @@
      </section>
 
      <!-- Service section to show what company has to offers-->
+      <!-- we have 5 of them to work with-->
       <section class="services" id="services">
         <h2>Our Services</h2>
 
     <!-- first 1 service, class for same style, with images, h3 title, paragraph and link-->
      <!-- corrected service-1-digital to service service-digital because my initial format was only one class name and each needs a different one-->
+     <!-- each have a article-->
         <article class="service service-digital">
         <img src="images/digital.jpg" alt="person using phone">
+        <!-- h3 for service name-->
         <h3>Digital Transformation</h3>  
         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, animi. Totam distinctio quidem doloribus adipisci quasi aut quaerat, ut impedit. Voluptates dignissimos corrupti id iusto assumenda aut eius ad aperiam.</p>
         <a href="#contact" class="button-link">Digital Plans</a>
@@ -71,8 +88,11 @@
     
 
             <!-- first 2 service, class for same style, with images, h3 title, paragraph and link-->
+             <!-- article was in my notes from week 3-->
+
         <article class="service service-marketing">
         <img src="images/marketing.jpg" alt="laptop">
+        <!-- h3 for service name-->
         <h3>Marketing</h3>  
         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, animi. Totam distinctio quidem doloribus adipisci quasi aut quaerat, ut impedit. Voluptates dignissimos corrupti id iusto assumenda aut eius ad aperiam.</p>
         <a href="#contact" class="button-link">Marketing Plans</a>
@@ -81,6 +101,7 @@
             <!-- first 3 service, class for same style, with images, h3 title, paragraph and link-->
         <article class="service service-video">
         <img src="images/video.jpg" alt="person using phone with a yt app">
+        <!-- h3 for service name-->
         <h3>Video Production</h3>  
         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, animi. Totam distinctio quidem doloribus adipisci quasi aut quaerat, ut impedit. Voluptates dignissimos corrupti id iusto assumenda aut eius ad aperiam.</p>
         <a href="#contact" class="button-link">Video Plans</a>
@@ -89,6 +110,7 @@
             <!-- first 4 service, class for same style, with images, h3 title, paragraph and link-->
         <article class="service service-web">
         <img src="images/web.jpg" alt="phone with pen notes">
+        <!-- h3 for service name-->
         <h3>Web Development</h3>  
         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, animi. Totam distinctio quidem doloribus adipisci quasi aut quaerat, ut impedit. Voluptates dignissimos corrupti id iusto assumenda aut eius ad aperiam.</p>
         <a href="#contact" class="button-link">Web Plans</a>
@@ -97,6 +119,7 @@
             <!-- first 5 service, class for same style, with images, h3 title, paragraph and link-->
         <article class="service service-print">
         <img src="images/print.jpg" alt="newspaper box on street">
+        <!-- h3 for service name-->
         <h3>Print</h3>  
         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, animi. Totam distinctio quidem doloribus adipisci quasi aut quaerat, ut impedit. Voluptates dignissimos corrupti id iusto assumenda aut eius ad aperiam.</p>
         <a href="#contact" class="button-link">Print Plans</a>
@@ -105,9 +128,9 @@
         </section>
          <!-- Our Vision section-->
          <!-- Using a group heading, with short paragraph and a link button all over the image-->
-
+        
          <section class="vision">
-            <img src="images/vision.jpg" alt="paper boards" class="vison-images">
+            <img src="images/vision.jpg" alt="paper boards" class="vision-images">
             <h2>Our Vision</h2>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, harum at? Quia voluptatum suscipit assumenda, expedita sapiente ab rem aperiam consequatur libero, blanditiis doloremque debitis molestiae, asperiores facere perspiciatis qui?</p>
             <a href="#" class="button-link">Learn More</a>
@@ -116,13 +139,15 @@
 
          <!-- Our Team section-->
          <!--using a heading with article contaning a image, name, job title and paragraph -->
+         <!-- section to hold the team-->
          <section class="team" id="team">
          <h2>Our Team</h2>
 
-            <!-- John Doe-->
+            <!-- John Doe--> <!-- each person has a profile-->
             <article class="team-member">
                 <img src="images/john.jpg" alt="john portrait">
                 <h3>John Doe</h3>
+                <!-- the class is to style it-->
                 <p class="job-title">CEO and Co-owner</p>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi mollitia, qui doloremque odit non rerum aut natus saepe laboriosam, voluptates officiis dignissimos! Consequatur adipisci minus laboriosam dolores ducimus, voluptatum modi?</p>
             </article>
@@ -131,6 +156,7 @@
             <article class="team-member">
                 <img src="images/bob.jpg" alt="Bob portrait">
                 <h3>Bob Rite</h3>
+                <!-- the class is to style it-->
                 <p class="job-title">CFO and Co-owner</p>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi mollitia, qui doloremque odit non rerum aut natus saepe laboriosam, voluptates officiis dignissimos! Consequatur adipisci minus laboriosam dolores ducimus, voluptatum modi?</p>
             </article>
@@ -144,7 +170,9 @@
             <h3>Send us a message</h3>
             <!-- email and message plus send button section-->
             <!-- contact form all have a label that is linked its id witha class to style in css-->
+            <!-- form groups the fields so they submit together-->
             <form class="contact-form">
+                <!-- label is use to name the field and input is the name-->
                 <label for="name">Full Name</label>
                 <input type="text" id="name" name="name">
 
@@ -152,19 +180,23 @@
                  <input type="email" id="email" name="email">
 
                 <label for="message">Message</label>
-                <!-- messsage box not working-->
+                <!-- message box not working-->
                 <!-- fix it with validator, i had a different opening and closing so i change it -->
+                 <!-- text and label area was in my notes from week 4-->
                 <textarea id="message" name="message" rows="6"></textarea> 
                 <!-- row is to set how tall the message box starts out-->
+                 <!-- send submit button-->
                 <button type="submit">Send</button>
             </form>
 
            <!-- hours of operation-->
-           <!-- ive tried using li and ul for this but ive quicly relised that the mockup shoes a table. I am using table for the grid, tr for rowws across, th for heading and td-->
-            <!-- added a missong h3 here-->
+           <!-- ive tried using li and ul for this but ive quicly relised that the mockup shows a table. I am using table for the grid, tr for rows across, th for heading and td-->
+            <!-- added a missing h3 title here-->
             <h3>Hours of operation</h3> 
+            <!-- used table to set a grid-->
            <table class="hours-table">
             <!-- days and hours-->
+             <!-- tr,th,td was in my notes from week 4-->
             <tr>
                 <th>Days</th>
                 <th>Hours</th>
@@ -183,14 +215,19 @@
            </table>
 
             <!-- map section-->
-            <!-- got the Alogonquin college map from google change my setting so its not on satelight and embed the code-->
+            <!-- got the Algonquin college map from google change my setting so its not on satellite and embed the code-->
             <h3>Location</h3>
+            <!-- used iframe to embeds the google link-->
+             <!-- title to describes the image map frame, src the embed code, width and height are the sizing, style to remove border, allowfullscreen is to permits full screen,
+              loading is to load the nap when the user is near, referrerpolicy is to add some limits-->
+              <!-- iframe map was in my notes from week 12-->
             <iframe class="map" title="Algonquin College map" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2803.9689205868717!2d-75.76017372365881!3d45.3494396410885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAlgonquin%20College%2C%201385%20Woodroffe%20Ave!5e0!3m2!1sen!2sca!4v1796004203101!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </section>
 
     </main>
-             <!-- Site footer-->
+         <!-- Site footer-->
          <!-- copyright and credits for images with link-->
+         <!-- footer in notes from week 12-->
           <footer class="site-footer">
             <p>&copy; Copyright Three Star Media, 2020</p>
             <p>All images are taken from <a href="https://unsplash.com">Unsplash</a></p>
@@ -198,5 +235,5 @@
 </body>
 </html>
 
-<!-- validator noticed warring for lorem language but its okay -->
+<!-- validator noticed warning for lorem language but its okay -->
 
