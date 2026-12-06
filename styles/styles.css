@@ -133,7 +133,19 @@ body {
 
 
 
+    /* setting up the home link
+    using first child to only select the first li*/
+ main-nav li:first-child (a){
+  background-color: #c78c06;
+    }
 
+  /* setting up the search bar
+  making input and the button sit on one row
+  using flex like that row is the default derection */
+  .search-form{
+    display: flex;
+    /* notes from week 10 */
+  }
 
 
 
@@ -147,9 +159,7 @@ body {
 
 
 
-    main-nav li: :first-child (a){
-
-    }
+   
 
 
        /***************************************
