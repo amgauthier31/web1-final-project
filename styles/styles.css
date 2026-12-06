@@ -76,13 +76,65 @@ table {
   sans-serif is the backup if the font if fails to load
   i picked 1.5. so it can be scales with all elements since it has no units*/
 body {
-  font-family: "open Sans", sans-serif;
+  font-family: "Open Sans", sans-serif;
   line-height: 1.5;
 
 }  
 
   /******* max 1200px*****/
     /******* START *****/
+
+    /* container to keep content at 1200px wide and that the backgroound goes full width 
+    notes from week 7 and 9*/
+    .container {
+      /* max-width is to let it get smaller on a phone */
+      max-width: 1200px;
+      /* auto to centres it*/
+      margin: 0 auto;
+      /* padding to keep text off the edge*/
+      padding: 1em;
+    }
+  
+
+
+   /***************************************
+              HEADER FOR MOBILE
+    ****************************************/  
+
+    /* the dark black is on the header and not the container. making it goes edge to edge */
+    .site-header {
+      background-color: #222;
+    }
+
+    /* setting up logo
+    display to let width and height work
+    object-fit is used to cover the image file box */
+    .logo{
+      display: block;
+      width: 100%;
+      height: 100px;
+      object-fit: contain;
+      /* assignment colours */
+      background-color: #c78c06;
+    }
+
+     /* setting up the nav links
+     on mobile each link is in its full row while being center
+     using flex to center the text */
+  main-nav a{
+    display: flex;
+    justify-content: center;
+    /* padding to make the row clickable */
+    padding: 1em;
+    color: white;
+    /* removing underlines under links */
+    text-decoration: none;
+    }
+
+
+
+
+
 
 
 
@@ -93,9 +145,7 @@ body {
 
     }
 
-    main-nav a{
 
-    }
 
     main-nav li: :first-child (a){
 
