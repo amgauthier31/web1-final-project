@@ -61,30 +61,30 @@ table {
               DEFAULT STYLE
     ****************************************/   
 
- // <weight>: Use a value from 300 to 800
-// <uniquifier>: Use a unique and descriptive class name
 
-.open-sans-<uniquifier> {
-  font-family: "Open Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
-}
+    /* using boder box to add padding and border where it doesnt grow bigger than expected, we went over this on week 7*/
+ html {
+  box-sizing: border-box;
+
+ }
+
+  *, *:before, *:after {
+    box-sizing: inherit;
+  }
+ 
+  /* typography with google fonts from week 12
+  sans-serif is the backup if the font if fails to load
+  i picked 1.5. so it can be scales with all elements since it has no units*/
+body {
+  font-family: "open Sans", sans-serif;
+  line-height: 1.5;
+
+}  
 
   /******* max 1200px*****/
     /******* START *****/
 
-    .logo{
-        display: block;
-        width: 100%;
-        height: 100px;
-        /* object-fit is used to cover image file box */
-        object-fit: contain;
-        position: left;
-        background-color: rgb(199, 144, 26);
-    }
+
 
 
 
