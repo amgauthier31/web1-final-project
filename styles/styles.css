@@ -203,4 +203,35 @@ body {
         align-items: center;
       }
 
+
+      /* logo desktop set up
+      square logo overrides the 100% width from phone
+      using flex shrink 0 to stops the nav and search from coming in 
+      using 80px for width and height to make a square*/
+      .logo{
+        width: 80px;
+        height: 80px;
+        flex-shrink: 0;
+      }
+
+        /* nav desktop set up
+        using padding to keep lines from touching left and right
+        using flex grow 1 to fill the space */
+        .main-nav{
+          flex-grow: 1;
+          padding: 0 2em;
+        }
+
+        /* adding the ul as a row of links instead of stacked rows */
+        .main-nav ul{
+          display: flex;
+    
+        }
+
+        /* adding the li links and they each get equal space of row using flex grow 1 */
+        .main-nav li{
+          flex-grow: 1;
+        }
+
+
     }
