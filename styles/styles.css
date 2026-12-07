@@ -184,7 +184,21 @@ body {
   display: none;
  } 
 
+
+        /***************************************
+              HERO FOR MOBILE
+    ****************************************/   
    
+
+     /* setting up the hero
+     the image is behide the text
+     using position relative to keep the image inside the hero
+     notes from week 7
+     padding of 1.5em 0 top and bottom*/
+     .welcome-banner{
+      position: relative;
+      padding: 1.5em 0;
+     }
 
 
        /***************************************
