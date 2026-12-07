@@ -77,6 +77,7 @@ table {
   i picked 1.5. so it can be scales with all elements since it has no units*/
 body {
   font-family: "Open Sans", sans-serif;
+  /* line-height is 1.5 because the reset made it 1 and the text was too small to read */
   line-height: 1.5;
 
 }  
@@ -91,7 +92,7 @@ body {
       max-width: 1200px;
       /* auto to centres it*/
       margin: 0 auto;
-      /* padding to keep text off the edge*/
+      /* padding 1em to keep text off the edge*/
       padding: 1em;
     }
   
@@ -103,6 +104,7 @@ body {
 
     /* the dark black is on the header and not the container. making it goes edge to edge */
     .site-header {
+       /* assignment colours */
       background-color: #222;
     }
 
@@ -111,7 +113,9 @@ body {
     object-fit is used to cover the image file box */
     .logo{
       display: block;
+      /* 100% because the mockup shows it going all the way across */
       width: 100%;
+      /* 100px is about how tall the bar looks like*/
       height: 100px;
       object-fit: contain;
       /* assignment colours */
@@ -121,10 +125,10 @@ body {
      /* setting up the nav links
      on mobile each link is in its full row while being center
      using flex to center the text */
-  main-nav a{
+  .main-nav a{
     display: flex;
     justify-content: center;
-    /* padding to make the row clickable */
+    /* padding to make the row clickable with 1em tall */
     padding: 1em;
     color: white;
     /* removing underlines under links */
@@ -135,7 +139,8 @@ body {
 
     /* setting up the home link
     using first child to only select the first li*/
- main-nav li:first-child (a){
+ .main-nav li:first-child a{
+   /* assignment colours */
   background-color: #c78c06;
     }
 
@@ -146,18 +151,38 @@ body {
     display: flex;
     /* notes from week 10 */
   }
+ 
+ 
+  /* setting up the search input
+  using flex grow to make it fill the space where the button doesnt use */
+  .search-form input{
+    flex-grow: 1;
+    /* space inside text */
+    /*padding 0.5em to make box taller compare to the text*/
+    padding: 0.5em;
+  }
 
 
+ /* setting up the search button
+ small dark button with a gold outline
+ using a magnifier icon that will later be replacing the words */
+ .search-form button{
+  /* assignment colours */
+  background-color: #222;
+  /*  1px solid because the mockup has a thin gold outline*/
+  border: 1px solid #c78c06;
+  color: white;
+  /* 0.5 em to matche everything else*/
+  padding: 0.5em;
+ }
 
 
-
-
-
-    main-nav ul{
-
-    }
-
-
+ /* setting up the search label
+ in the mockup we dont see the word Search next to the search bar
+ using display none will be to hide it*/
+ .search-form label{
+  display: none;
+ } 
 
    
 
@@ -166,10 +191,16 @@ body {
               MEDIA QUERIES
     ****************************************/   
 
+
+    /* everything in here only applies at 760px and wider for desktop 
+    notes from week 9*/
     @media screen and (min-width:760px){
-
-    }
-
-    main{
+      /* header desktop set up
+      logo, nav, and search bar in one row and are the 3 children side by side
+      using align items to center*/
+      .header-top{
+        display: flex;
+        align-items: center;
+      }
 
     }
