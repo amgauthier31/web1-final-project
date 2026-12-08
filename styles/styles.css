@@ -200,6 +200,36 @@ body {
       padding: 1.5em 0;
      }
 
+     /* setting up banner image
+     this images goes behind the text, it is at 100% fill of the hero
+     using object fit cover to fit the image without stretching it 
+     notes from week 7 again for positioning and sizes
+     using absolute so the text can sit on top of image*/
+     .banner-images{
+      position: absolute;
+      /* top and left is to like pin the image */
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+     }
+
+      /* setting up dark text box that sits on top of image
+        using position relative to keep the image inside the hero*/
+        .banner-content{
+        position: relative;
+        /* assignment colours
+        but in the mockup the colour is see through, i will come back to this later after looking at my notes*/
+        background-color: #222;
+         /* assignment colours */
+         color: white;
+        }
+
+
+
+        
+
 
        /***************************************
               MEDIA QUERIES
