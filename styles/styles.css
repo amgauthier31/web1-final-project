@@ -77,7 +77,8 @@ table {
   i picked 1.5. so it can be scales with all elements since it has no units*/
 body {
   font-family: "Open Sans", sans-serif;
-  /* line-height is 1.5 because the reset made it 1 and the text was too small to read */
+  /* line-height is 1.5 because the reset made it 1 and the text was too small to read
+  1.5 make it all scales together */
   line-height: 1.5;
 
 }  
@@ -226,9 +227,48 @@ body {
          color: white;
         }
 
+       /* setting up the heading Welcome to.... */
+       /*need to put back the bold text size
+       notes from week 6 
+       using 2.5rem is the closet i can assume the font is set at
+       font weight at 700 to make it bold
+       using line height to keep them close together 1.2*/
+       .banner-content h1{
+        font-size: 2.5rem;
+        font-weight: 700;
+        line-height: 1.2;
+        /* need to add space under the heading since the reset took it away
+        using margin bottom*/
+        margin-bottom: 0.5em;
+       }
+
+       /* setting up the paragraph under the heading
+      need to add space under sice the reset took it away
+      notes from week 7*/
+      .banner-content p{
+        margin-bottom: 1em;
+      }
+
+             /* setting up the buttin link
+             connect with us
+             mockup shows a yellow gold button with white wrtiiting
+             using inline block so the padding can work and stay the same size as the words
+             notes from week 7*/
+             .button-link {
+              display: inline-block;
+              /* using 1em and 2 em for padding to see first */
+              padding: 1em 2em;
+              /* assignment colours */
+              background-color: #c78c06;
+              color: white;
+              /* removing the underline from link*/
+              text-decoration: none;
+             }
 
 
-        
+
+
+
 
 
        /***************************************
