@@ -336,6 +336,45 @@ h2{
           margin-bottom: 1em;
         }
 
+         /* setting up the service images
+         using again block to take the gap away and 100% to fill*/
+         .service img{
+          display: block;
+          width: 100%;
+         }
+
+          /* setting up the service titles h3
+          adding what the reset took aaway, bold and size
+         using 1.5rem to make it a little bit smaller than the h2
+         padding like that the wordds dont touch*/
+         .service h3{
+          font-size: 1.5rem;
+          font-weight: 700;
+          line-height: 1.2;
+          padding: 0.5em 0.5em 0;
+         }
+
+          /* setting up the service paragraphs
+          same padding as the title*/
+          .service p{
+            padding: 0.5em;
+          }
+
+            /* setting up the service buttons
+            mockup has dark button with white writting
+            using button link to only target them
+            and marging so they dont touche the edge*/
+            /* assignment colours */
+            .service .button-link{
+              background-color: #222;
+              margin: 0.5em 0.5em;
+            }
+
+
+
+
+
+
        /***************************************
               MEDIA QUERIES
     ****************************************/   
@@ -380,6 +419,65 @@ h2{
         /* adding the li links and they each get equal space of row using flex grow 1 */
         .main-nav li{
           flex-grow: 1;
+        }
+
+         /* about desktop set up
+         image with text side by side
+         flex on container so they are in a row
+         notes from week 10*/
+         .about-content{
+          display: flex;
+         }
+
+         /* about image desktop
+         using 50% to get the image to only fill half the row
+         and object fitcover so it fill without stretching*/
+         .about-image{
+          width: 50%;
+          object-fit: cover;
+         }
+
+ /* i am working on this mid workout set */
+ /* working over 46h a week has be doing this*/ 
+ /* im also starting to get sickkkkkkk */
+ /* staying commited*/        
+
+         /* about text desktop
+         using flex grow 1 to take the rest of the row
+         adding padding so the text doesnt touch*/
+         .about-text{
+          flex-grow: 1;
+          padding-left: 1em;
+         }
+
+       /* services desktop set up
+       in mockup first 2 cards are in row and then it goes to 3 cards in the second row
+       using grid to set rows and columns with all same width
+       using 6 since 2x3=6 for rows and columns
+       using grid gap for the space between them
+       notes from week 11*/
+       .services .container{
+        display: grid;
+        grid-template-columns: repeat(6, 1fr );
+        grid-gap: 1em;
+       }
+  
+
+        /* set up the h2 
+        using span so the title takes the whole first row and it cover the 6 columns*/
+        .service h2{
+          grid-column: span 6;
+        }
+
+        /* set up first 2 cards
+        using span 3 so each card cover 3 of the 6 columns
+        this makes the 2 cards fill the row and are each half the width*/
+        /* using a comma between them so the rule works for both cards
+         without the comma it would only look for one card inside the other */
+         /* i had to google this one because i had no clue https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Selector_list*/
+        .service-digital, 
+        .service-markething{
+          grid-column: span 3;
         }
 
     }
