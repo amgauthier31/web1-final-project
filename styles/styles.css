@@ -119,6 +119,8 @@ body {
       /* 100px is about how tall the bar looks like*/
       height: 100px;
       object-fit: contain;
+      /* had made it only center and forgot to position on it to the left for the mobile*/
+      object-position: left;
       /* assignment colours */
       background-color: #c78c06;
     }
@@ -131,7 +133,8 @@ body {
     justify-content: center;
     /* padding to make the row clickable with 1em tall */
     padding: 1em;
-    color: white;
+    /* assigment colours gold yellow*/
+    color: #c78c06;
     /* removing underlines under links */
     text-decoration: none;
     }
@@ -143,6 +146,8 @@ body {
  .main-nav li:first-child a{
    /* assignment colours */
   background-color: #c78c06;
+  /* i was missing a assigment colours here*/
+  color: #222;
     }
 
   /* setting up the search bar
@@ -172,10 +177,14 @@ body {
   background-color: #222;
   /*  1px solid because the mockup has a thin gold outline*/
   border: 1px solid #c78c06;
-  color: white;
+  /* assignment colours*/
+  color: #c78c06;
   /* 0.5 em to matche everything else*/
   padding: 0.5em;
  }
+
+  /* NOTE: the mockup has a little magnifier icon instead of the word Search
+ i don't know how to add it yet, i will do this later*/
 
 
  /* setting up the search label
@@ -267,9 +276,65 @@ body {
 
 
 
+             /* NOTE: the mockup has a little triangle on the button at the end
+             i don't know how to add it yet, i will check my notes later*/
 
 
 
+
+     /***************************************
+              ABOUT US FOR MOBILE
+    ****************************************/  
+
+
+    /* setting up the about us section
+    creem beige that goes from edge to edge*/
+    .about {
+       /* assignment colours */
+       background-color: #ffe6ac;
+    }
+
+
+     /* setting up the about image
+     on mobile the images is on top of text but them on desktop i need to use a display block to make the image inline with a small gap under
+     notes from week 7*/
+     .about-image{
+      display: block;
+      width: 100%;
+     }
+ /* setting up the headings h2
+ adding back whta the reset took away, bold and size
+using 2rem to make it a little bit smaller than the h1
+also adding a margin bottom*/
+h2{
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.5em;
+}
+
+
+ /* setting up the about paragraphs
+ space between both*/
+ .about p{
+  margin-bottom: 1em;
+ }
+
+
+        /***************************************
+              SERVICE FOR MOBILE
+    ****************************************/   
+
+
+        /* setting up each service card
+        cream box for each service
+        on mobile theyre stacked
+        using marging bottom for space*/
+        .service{
+          /* assignment colours */
+          background-color: #ffe6ac;
+          margin-bottom: 1em;
+        }
 
        /***************************************
               MEDIA QUERIES
@@ -317,5 +382,5 @@ body {
           flex-grow: 1;
         }
 
-
     }
+
