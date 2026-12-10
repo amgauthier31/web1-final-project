@@ -260,7 +260,7 @@ body {
 
              /* setting up the buttin link
              connect with us
-             mockup shows a yellow gold button with white wrtiiting
+             mockup shows a yellow gold button with white writting
              using inline block so the padding can work and stay the same size as the words
              notes from week 7*/
              .button-link {
@@ -269,7 +269,7 @@ body {
               padding: 1em 2em;
               /* assignment colours */
               background-color: #c78c06;
-              color: white;
+              color: #222;
               /* removing the underline from link*/
               text-decoration: none;
              }
@@ -367,8 +367,48 @@ h2{
             /* assignment colours */
             .service .button-link{
               background-color: #222;
+              color: white;
               margin: 0.5em 0.5em;
             }
+
+
+    /***************************************
+              VISION FOR MOBILES
+    ****************************************/  
+
+    /* setting up the vision section
+    repeating format of hero
+    image behind text
+    using position relative*/
+    .vision{
+      position: relative;
+    }
+
+
+     /* setting up the vision image
+     using absolute to make the writting sit on top
+     100% to fill without stretching*/
+     .vision-images{
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+     }
+
+      /* setting up the vision text
+      using text relative so the writting is in top in white*/
+      .vision .container{
+        position: relative;
+        color: white;
+      }
+
+      /*Setting the h2 white*/
+      .vision h2{
+        color: white;
+      }
+
 
 
 
@@ -465,7 +505,7 @@ h2{
 
         /* set up the h2 
         using span so the title takes the whole first row and it cover the 6 columns*/
-        .service h2{
+        .services h2{
           grid-column: span 6;
         }
 
@@ -476,9 +516,35 @@ h2{
          without the comma it would only look for one card inside the other */
          /* i had to google this one because i had no clue https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Selector_list*/
         .service-digital, 
-        .service-markething{
+        .service-marketing{
           grid-column: span 3;
         }
+
+          /* set up last 3 cards
+          using span 2 this time so they all fill the second row
+          using th commas again*/
+          .service-video,
+          .service-web,
+          .service-print{
+            grid-column: span 2;
+          }
+
+          /* set up to take away the margin bottom for the mobile version*/
+          .service{
+            margin-bottom: 0;
+          }
+
+          /* service buttons desktop
+          mockup button are going across all the bottom card
+          using display block to fill this
+          and text center to week them in the middle
+          notes from week 7*/
+          .service .button-link{
+            display: block;
+            text-align: center;
+          }
+
+
 
     }
 
