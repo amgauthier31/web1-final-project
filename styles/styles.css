@@ -469,6 +469,83 @@ h2{
         margin-bottom: 0.5em;
        }
 
+    /***************************************
+             CONTACT FOR MOBILE
+    ****************************************/  
+
+
+      /* setting up the h3 titles
+      same concept here again as other h3*/
+      .contact h3{
+        font-size: 1.5rem;
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 0.5em;
+      }
+
+         /* space under each box
+         using comma to applie to both*/
+         .contact-form,
+         .hours-box,
+         .location-box{
+          margin-bottom: 1em;
+         }
+
+
+         /* using block so each label is on its own row*/
+         .contact-form label{
+          display: block;
+         }
+
+
+          /* setting up the boxes to type in
+          using 100 to fill the row
+          using a comma to applie to both*/
+          .contact-form input,
+          .contact-form textarea{
+            display: block;
+            width: 100%;
+            padding: 0.5em;
+            margin-bottom: 1em;
+          }
+
+          /* seeting the button that is dark with gold writting*/
+          .contact-form button{
+            /* assignment colours */
+            background-color: #222;
+            color: #c78c06;
+            border: 1px solid #222;
+            padding: 0.5em;
+          }
+
+
+           /* setting up the hours table
+           using 100% so it goes all the way across*/
+           .hours-table{
+            width: 100%;
+           }
+
+           /* adding lines and space inside box*/
+           .hours-table th,
+           .hours-table td{
+            border: 1px solid #222;
+            padding: 1em;
+           }
+
+           /* adding color cream on top of row*/
+           .hours-table th{
+            background-color: #ffe6ac;
+           }
+
+           /* using 100% to the map so it doesnt go off the screen of mobile*/
+           .map{
+            display: block;
+            width: 100%;
+           }
+
+
+         
+
 
 
        /***************************************
