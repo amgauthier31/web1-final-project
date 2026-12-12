@@ -409,6 +409,23 @@ h2{
         color: white;
       }
 
+      /* back on here to finish the vison part*/
+
+      /* setting up the vision paragraph
+      adding space with margin bottom*/
+      .vision p{
+        margin-bottom: 1em;
+      }
+
+      /* setting up the vision button
+      the mockup has a dark button with gold outline
+      using the link to only target that*/
+      .vision .button-link{
+        /* assignment colours */
+        background-color: #222;
+        color: white;
+        border: 1px solid #c78c06
+      }
 
 
 
