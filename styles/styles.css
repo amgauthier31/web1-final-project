@@ -706,6 +706,28 @@ h2{
             order: -1;
           }
 
+           /* contact desktop set up
+           using grid and columns repeat to make the form and map side by side and the hours under*/
+           .contact-content{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-gap: 1em;
+            }
+
+            /* making the title take the whole first row*/
+           .contact h2{
+            grid-column: span 2;
+           }
+
+
+           /* moving the hours table to the third row
+           using span 2 like that it can go all the way across*/
+           .hours-box{
+            grid-column: span 2;
+            grid-row: 3;
+           }
+
+           /* waitttt am i almost done this assigment????? */
 
     }
 
