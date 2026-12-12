@@ -424,11 +424,50 @@ h2{
         /* assignment colours */
         background-color: #222;
         color: white;
-        border: 1px solid #c78c06
+        border: 1px solid #c78c06;
       }
 
+       /***************************************
+              TEAM FOR MOBILE
+    ****************************************/ 
 
+       /* setting up each team card
+       cream box just like with the services 
+       moblie the images is on top of text with margin for space*/
+       .team-member{
+         /* assignment colours */
+         background-color: #ffe6ac;
+         margin-bottom: 1em;
+       }
 
+       /* using block to take away the gap with then 100% to fill*/
+       .team-member img{
+        display: block;
+        width: 100%;
+      
+       }
+
+       /* using padding so the text dont touch the edge*/
+       .team-text{
+        padding: 1em;
+       }
+
+       /* setting up the names h3
+       adding what the reset took away, bold and size
+       keeping 1.5rem like the service section*/
+       .team-member h3{
+        font-size: 1.5rem;
+        font-weight: 700;
+        line-height: 1.2;
+       }
+
+       /* setting up the job title
+       bold with gold under it using border bottom*/
+       .job-title{
+        font-weight: 700;
+        border-bottom: 2px solid #c78c06;
+        margin-bottom: 0.5em;
+       }
 
 
 
@@ -561,6 +600,34 @@ h2{
             text-align: center;
           }
 
+          /* team desktop set up
+          image and text side by side like the about section
+          using flex for the row
+          taking away the space from mobile*/
+          .team-member{
+            display: flex;
+            margin-bottom: 0;
+          }
+
+          /* each one takes half the row
+          using a comma enter just like vison so it applies to both*/
+          .team-member img,
+          .team-text{
+            width: 50%;
+          }
+
+          /* using object fit cover to fill the image without it stretching*/
+          .team-member img{
+            object-fit: cover;
+          }
+
+          /* bob section is flipped
+          text on the left and image right
+          using -1 to move that
+          notes from week 10*/
+          .team-member:last-child .team-text{
+            order: -1;
+          }
 
 
     }
