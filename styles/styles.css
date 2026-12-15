@@ -171,7 +171,7 @@ body {
 
  /* setting up the search button
  small dark button with a gold outline
- using a magnifier icon that will later be replacing the words */
+ using a magnifier icon from the material icons font */
  .search-form button{
   /* assignment colours */
   background-color: #222;
@@ -185,6 +185,13 @@ body {
 
   /* NOTE: the mockup has a little magnifier icon instead of the word Search
  i don't know how to add it yet, i will do this later*/
+ /* setting up the magnifier icon
+ notes from week 12 icon fonts with google
+ the icon is a text so we can change it color unlike for example a emoji 
+ using block to take away the extrat gap under it*/
+ .search-form .material-icons{
+  display: block;
+ }
 
 
  /* setting up the search label
