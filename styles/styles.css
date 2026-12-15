@@ -5,7 +5,7 @@
               RESET
     ****************************************/   
     
-    /**** promp to add css file: create a css file called styles in a styles folder and link it to the index.html page. inn the css, add the meyerweb css reset ***/
+    /**** prompt to add css file: create a css file called styles in a styles folder and link it to the index.html page. in the css, add the meyerweb css reset ***/
 
 
 html, body, div, span, applet, object, iframe,
@@ -62,7 +62,7 @@ table {
     ****************************************/   
 
 
-    /* using boder box to add padding and border where it doesnt grow bigger than expected, we went over this on week 7*/
+    /* using border box to add padding and border where it doesnt grow bigger than expected, we went over this on week 7*/
  html {
   box-sizing: border-box;
 
@@ -111,7 +111,7 @@ body {
 
     /* setting up logo
     display to let width and height work
-    object-fit is used to cover the image file box */
+    object-fit contain is used to cover the image file box without cropping*/
     .logo{
       display: block;
       /* 100% because the mockup shows it going all the way across */
@@ -250,7 +250,7 @@ body {
        /* setting up the heading Welcome to.... */
        /*need to put back the bold text size
        notes from week 6 
-       using 2.5rem is the closet i can assume the font is set at
+       using 2.5rem is the closest i can assume the font is set at
        font weight at 700 to make it bold
        using line height to keep them close together 1.2*/
        .banner-content h1{
@@ -263,13 +263,13 @@ body {
        }
 
        /* setting up the paragraph under the heading
-      need to add space under sice the reset took it away
+      need to add space under since the reset took it away
       notes from week 7*/
       .banner-content p{
         margin-bottom: 1em;
       }
 
-             /* setting up the buttin link
+             /* setting up the button link
              connect with us
              mockup shows a yellow gold button with white writting
              using inline block so the padding can work and stay the same size as the words
@@ -287,8 +287,8 @@ body {
 
              /* NOTE: the mockup has a little triangle on the button at the end
              i don't know how to add it yet, i will check my notes later
-             the triangles is from google icon font
-             i have added then to the html with a snap so no extra css needed*/
+             the triangles are from google icon font
+             i have added then to the html with a span so no extra css needed*/
 
             
 
@@ -313,7 +313,7 @@ body {
       width: 100%;
      }
  /* setting up the headings h2
- adding back whta the reset took away, bold and size
+ adding back what the reset took away, bold and size
 using 2rem to make it a little bit smaller than the h1
 also adding a margin bottom*/
 h2{
@@ -354,9 +354,9 @@ h2{
          }
 
           /* setting up the service titles h3
-          adding what the reset took aaway, bold and size
+          adding what the reset took away, bold and size
          using 1.5rem to make it a little bit smaller than the h2
-         padding like that the wordds dont touch*/
+         padding like that the words dont touch*/
          .service h3{
           font-size: 1.5rem;
           font-weight: 700;
@@ -443,7 +443,7 @@ h2{
 
        /* setting up each team card
        cream box just like with the services 
-       moblie the images is on top of text with margin for space*/
+       mobile the images is on top of text with margin for space*/
        .team-member{
          /* assignment colours */
          background-color: #ffe6ac;
@@ -637,7 +637,7 @@ h2{
 
          /* about image desktop
          using 50% to get the image to only fill half the row
-         and object fitcover so it fill without stretching*/
+         and object fit cover so it fill without stretching*/
          .about-image{
           width: 50%;
           object-fit: cover;
@@ -688,7 +688,7 @@ h2{
 
           /* set up last 3 cards
           using span 2 this time so they all fill the second row
-          using th commas again*/
+          using the commas again*/
           .service-video,
           .service-web,
           .service-print{
@@ -703,7 +703,7 @@ h2{
           /* service buttons desktop
           mockup button are going across all the bottom card
           using display block to fill this
-          and text center to week them in the middle
+          and text center to keep them in the middle
           notes from week 7*/
           .service .button-link{
             display: block;
@@ -733,7 +733,8 @@ h2{
 
           /* bob section is flipped
           text on the left and image right
-          using -1 to move that
+          using last child to only select bob
+          using -1 to move that so it goes in the front
           notes from week 10*/
           .team-member:last-child .team-text{
             order: -1;
