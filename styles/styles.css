@@ -237,8 +237,12 @@ body {
         .banner-content{
         position: relative;
         /* assignment colours
-        but in the mockup the colour is see through, i will come back to this later after looking at my notes*/
-        background-color: #222;
+        but in the mockup the colour is see through, i will come back to this later after looking at my notes
+        went back to notes from week 5 and found the rgba
+        when you add a fourth number it change it see through
+        going from 222 to 34, 34,34 since its the same color in rgb
+        adding 0.5 to make it see throuugh*/
+        background-color: rgba(34, 34, 34, 0.5);
          /* assignment colours */
          color: white;
         }
@@ -281,13 +285,12 @@ body {
               text-decoration: none;
              }
 
-
-
              /* NOTE: the mockup has a little triangle on the button at the end
-             i don't know how to add it yet, i will check my notes later*/
+             i don't know how to add it yet, i will check my notes later
+             the triangles is from google icon font
+             i have added then to the html with a snap so no extra css needed*/
 
-
-
+            
 
      /***************************************
               ABOUT US FOR MOBILE
@@ -550,8 +553,31 @@ h2{
             width: 100%;
            }
 
-
+       /***************************************
+              FOOTER
+    ****************************************/
          
+    /* setting up the footer
+    dark background
+    does edge to edge like the header
+    has gold writting*/
+    .site-footer{
+      /* assignment colours */
+      background-color: #222;
+      color: #c78c06;
+    }
+
+       /* setting up the footer paragraphs
+       using margin to add back space */
+       .site-footer p{
+        margin-bottom: 0.5em;
+       }
+
+       /* the unsplash link was blue
+       changing it to gold*/
+       .site-footer a{
+        color: #c78c06;
+       }
 
 
 
