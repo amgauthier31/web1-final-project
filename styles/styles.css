@@ -188,7 +188,7 @@ body {
  /* setting up the magnifier icon
  notes from week 12 icon fonts with google
  the icon is a text so we can change it color unlike for example a emoji 
- using block to take away the extrat gap under it*/
+ using block to take away the extra gap under it*/
  .search-form .material-icons{
   display: block;
  }
@@ -241,7 +241,7 @@ body {
         went back to notes from week 5 and found the rgba
         when you add a fourth number it change it see through
         going from 222 to 34, 34,34 since its the same color in rgb
-        adding 0.5 to make it see throuugh*/
+        adding 0.5 to make it see through*/
         background-color: rgba(34, 34, 34, 0.5);
          /* assignment colours */
          color: white;
